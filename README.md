@@ -11,14 +11,12 @@
 <h3 align="center">Rapid Responses For Safer Communities</h3>
 
 
-## About
-
-This project was created for HackVerse 2023 by Team 520 . 
+ 
 ## Team Members:
 
-- [Anand](https://github.com/zodwick)
-- [Jeff Prakash](https://github.com/jeffprakash)
-- [Muhammed Jamal](https://github.com/jamaljm)
+- Manmohan Singh
+- Lokesh Vaishnav
+
 
 
 <p align="center">
